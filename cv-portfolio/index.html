@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ayat Bchini - CV / Portfolio</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav class="navbar" aria-label="Navigation principale">
+    <ul>
+      <li><a href="#accueil">Accueil</a></li>
+      <li><a href="#formation">Formation</a></li>
+      <li><a href="#experiences">Expériences</a></li>
+      <li><a href="#competences">Compétences</a></li>
+      <li><a href="#projets">Projets</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button type="button" id="theme-toggle">Mode sombre</button>
+  </nav>
+
+  <header id="accueil" class="hero">
+    <img src="images/photo.jpg" alt="Portrait d'Ayat Bchini" width="200" height="228">
+    <div>
+      <h1>Ayat Bchini</h1>
+      <p class="subtitle">Étudiante en Informatique de gestion · Data &amp; Analyse</p>
+      <p class="badge">Recherche un stage : Data Analyst · Analyste BI · Data Engineer junior</p>
+      <p>Étudiante à l'ESEN et titulaire d'un baccalauréat Mathématiques, je suis formée au SQL, à Python et aux outils d'analyse de données. Je souhaite transformer des données brutes en reporting clair et exploitable.</p>
+    </div>
+  </header>
+
+  <main>
+    <section id="formation" class="section">
+      <h2>Formation</h2>
+      <article class="card">
+        <h3>Licence en Informatique de gestion</h3>
+        <p class="date">2025 – aujourd'hui</p>
+        <p>ESEN – École Supérieure de l'Économie Numérique</p>
+        <p>Modules : réseaux et infrastructures informatiques, systèmes d'exploitation, programmation et automatisation par scripts.</p>
+      </article>
+      <article class="card">
+        <h3>Baccalauréat Mathématiques</h3>
+        <p class="date">2025</p>
+        <p>Lycée Hrairia 2</p>
+      </article>
+
+      <h3 class="subheading">Certifications</h3>
+      <ul class="grid">
+        <li class="card"><strong>Introduction to Oracle SQL</strong><br>DataCamp · Oct. 2026</li>
+        <li class="card"><strong>Hedera Certified Developer Associate (HCDA)</strong><br>Hedera · Sept. 2026</li>
+        <li class="card"><strong>Hedera Business Foundation (HBF)</strong><br>Hedera · Sept. 2026</li>
+        <li class="card"><strong>Hedera Certified Foundation (HCF)</strong><br>Hedera · Août 2026</li>
+      </ul>
+    </section>
+
+    <section id="experiences" class="section">
+      <h2>Expériences et stages</h2>
+      <article class="card">
+        <h3>À la recherche d'un premier stage</h3>
+        <p>Je suis disponible pour un stage en data ou en Business Intelligence.</p>
+      </article>
+    </section>
+
+    <section id="competences" class="section">
+      <h2>Compétences</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>Data &amp; BI</h3>
+          <p>SQL (Oracle SQL), Excel, Power BI</p>
+        </article>
+        <article class="card">
+          <h3>Programmation</h3>
+          <p>Python, JavaScript, HTML, CSS</p>
+        </article>
+        <article class="card">
+          <h3>Systèmes et outils</h3>
+          <p>Linux, Git / GitHub, systèmes d'exploitation, réseaux</p>
+        </article>
+        <article class="card">
+          <h3>Blockchain</h3>
+          <p>Réseau Hedera (certifiée)</p>
+        </article>
+        <article class="card">
+          <h3>Atouts</h3>
+          <p>Résolution de problèmes, apprentissage rapide, communication et prise de parole, travail en équipe, gestion du temps</p>
+        </article>
+        <article class="card">
+          <h3>Langues</h3>
+          <p>Arabe, français, anglais</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="projets" class="section">
+      <h2>Projets</h2>
+      <article class="card">
+        <h3>CV / Portfolio personnel</h3>
+        <p>Site responsive réalisé en HTML, CSS et JavaScript : mode sombre, animation des sections et formulaire validé.</p>
+      </article>
+    </section>
+
+    <section id="contact" class="section">
+      <h2>Contact</h2>
+      <address>
+        <p>E-mail : <a href="mailto:bchiniayat@gmail.com">bchiniayat@gmail.com</a></p>
+        <p>Téléphone : <a href="tel:+21654849996">+216&nbsp;54&nbsp;849&nbsp;996</a></p>
+        <p>Tunisie</p>
+      </address>
+
+      <form id="contact-form" novalidate>
+        <label for="name">Nom</label>
+        <input type="text" id="name" name="name" autocomplete="name">
+        <p class="error" id="name-error"></p>
+
+        <label for="email">E-mail</label>
+        <input type="email" id="email" name="email" autocomplete="email">
+        <p class="error" id="email-error"></p>
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5"></textarea>
+        <p class="error" id="message-error"></p>
+
+        <button type="submit">Envoyer</button>
+        <p id="form-status" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Ayat Bchini</p>
+  </footer>
+
+  <button type="button" id="back-to-top" aria-label="Retour en haut" hidden>↑</button>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>La Tavola - Restaurant italien</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a href="#accueil" class="logo">La Tavola</a>
+    <button type="button" id="menu-toggle" aria-controls="main-nav" aria-expanded="false" aria-label="Ouvrir le menu">☰</button>
+    <nav id="main-nav" aria-label="Navigation principale">
+      <ul>
+        <li><a href="#accueil">Accueil</a></li>
+        <li><a href="#carte">La carte</a></li>
+        <li><a href="#apropos">À propos</a></li>
+        <li><a href="#reservation">Réservation</a></li>
+        <li><a href="#infos">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="accueil" class="hero">
+      <h1>La Tavola</h1>
+      <p>Cuisine italienne, faite maison</p>
+      <a href="#reservation" class="button">Réserver une table</a>
+      <img src="images/accueil.svg" alt="Illustration d'une table dressée avec une pizza et un verre">
+    </section>
+
+    <section id="carte" class="section">
+      <h2>La carte</h2>
+      <div class="menu-grid">
+        <article class="dish">
+          <img src="images/margherita.jpg" alt="Pizza margherita">
+          <div class="dish-text">
+            <h3>Pizza Margherita</h3>
+            <p>Tomate, mozzarella, basilic frais.</p>
+            <p class="price">18 TND</p>
+          </div>
+        </article>
+        <article class="dish">
+          <img src="images/carbonara.jpg" alt="Assiette de spaghetti carbonara">
+          <div class="dish-text">
+            <h3>Spaghetti Carbonara</h3>
+            <p>Œuf, parmesan, bœuf fumé, poivre noir.</p>
+            <p class="price">24 TND</p>
+          </div>
+        </article>
+        <article class="dish">
+          <img src="images/lasagnes.jpg" alt="Part de lasagnes">
+          <div class="dish-text">
+            <h3>Lasagnes à la bolognaise</h3>
+            <p>Viande de bœuf, béchamel, parmesan.</p>
+            <p class="price">26 TND</p>
+          </div>
+        </article>
+        <article class="dish">
+          <img src="images/risotto.jpg" alt="Risotto aux champignons">
+          <div class="dish-text">
+            <h3>Risotto aux champignons</h3>
+            <p>Riz arborio crémeux et champignons.</p>
+            <p class="price">28 TND</p>
+          </div>
+        </article>
+        <article class="dish">
+          <img src="images/tiramisu.jpg" alt="Part de tiramisu">
+          <div class="dish-text">
+            <h3>Tiramisu</h3>
+            <p>Mascarpone, café et cacao.</p>
+            <p class="price">14 TND</p>
+          </div>
+        </article>
+        <article class="dish">
+          <img src="images/panna-cotta.jpg" alt="Panna cotta aux fruits rouges">
+          <div class="dish-text">
+            <h3>Panna cotta</h3>
+            <p>Crème vanillée et coulis de fruits rouges.</p>
+            <p class="price">12 TND</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="apropos" class="section">
+      <h2>À propos</h2>
+      <p>La Tavola réunit la famille et les amis autour d'une cuisine italienne simple et généreuse. Nos pâtes et nos pizzas sont préparées chaque jour avec des produits frais.</p>
+    </section>
+
+    <section id="reservation" class="section">
+      <h2>Réservation</h2>
+      <form id="booking-form" novalidate>
+        <label for="name">Nom</label>
+        <input type="text" id="name" name="name" autocomplete="name">
+        <p class="error" id="name-error"></p>
+
+        <label for="date">Date</label>
+        <input type="date" id="date" name="date">
+        <p class="error" id="date-error"></p>
+
+        <label for="guests">Nombre de personnes</label>
+        <input type="number" id="guests" name="guests" min="1" max="12">
+        <p class="error" id="guests-error"></p>
+
+        <button type="submit" class="button">Réserver</button>
+        <p id="form-status" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer id="infos">
+    <section>
+      <h2>Horaires</h2>
+      <p>Mardi à dimanche : 12h00 – 23h00</p>
+      <p>Fermé le lundi</p>
+    </section>
+    <section>
+      <h2>Contact</h2>
+      <address>
+        <p>12, rue des Oliviers, La Marsa (adresse fictive)</p>
+        <p>Téléphone : +216&nbsp;00&nbsp;000&nbsp;000</p>
+        <p>E-mail : contact@latavola.example</p>
+      </address>
+    </section>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

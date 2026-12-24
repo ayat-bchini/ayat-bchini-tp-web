@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Convertisseur d'unités</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <h1>Convertisseur d'unités</h1>
+    <p>Longueur, masse et température</p>
+  </header>
+
+  <main>
+    <section class="converter" aria-label="Convertisseur">
+      <label for="category">Catégorie</label>
+      <select id="category">
+        <option value="length">Longueur</option>
+        <option value="mass">Masse</option>
+        <option value="temperature">Température</option>
+      </select>
+
+      <label for="value">Valeur à convertir</label>
+      <input type="text" id="value" inputmode="decimal" autocomplete="off">
+      <p id="error" role="alert"></p>
+
+      <div class="units">
+        <div>
+          <label for="from">De</label>
+          <select id="from"></select>
+        </div>
+        <button type="button" id="swap" aria-label="Inverser les unités">⇄</button>
+        <div>
+          <label for="to">Vers</label>
+          <select id="to"></select>
+        </div>
+      </div>
+
+      <p>Résultat</p>
+      <output id="result" for="value from to">—</output>
+    </section>
+  </main>
+
+  <footer>
+    <p><a href="../">Retour à mes projets</a></p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
